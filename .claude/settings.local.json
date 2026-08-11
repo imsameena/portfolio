@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/private/tmp/claude-501/-Users-sameenashaik-Desktop-claude-script/c162b718-bccf-4919-9b88-499c71067d16/scratchpad\")",
+      "Bash(curl -sf http://localhost:5173)",
+      "Bash(break)",
+      "Read(//private/tmp/**)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
